@@ -1,0 +1,12 @@
+#!/bin/sh
+# cog
+# Copyright (c) 2026 Imagineee
+
+if [[ "$1" == "h" ]]; then
+  cogp h
+elif [[ -z "$1" ]]; then
+  cogp h
+else
+  command=$(cogp $@)
+  $command
+fi
